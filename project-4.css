@@ -1,0 +1,138 @@
+html {
+    box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: inherit;
+}
+
+:root {
+    --grey: #787c7e;
+    --gold: #c9b458;
+    --green: #6aaa64;
+    --light-grey: #d3d6da;
+    --dark-grey: #4b4d4f;
+    --text-present: white;
+    --text-absent: black;
+}
+
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+body {
+    font-family: 'Libre Franklin', Helvetica, sans-serif;
+    font-weight: 600;
+    text-align: center;
+}
+
+.container {
+    max-width: 800px;
+    margin: 50px auto 0;
+}
+
+header {
+    max-width: 375px;
+    margin: 0 auto;
+    position: relative;
+}
+
+h1 {
+    margin-bottom: 3rem;
+}
+
+.green {
+    color: var(--green);
+    font-weight: bold;
+}
+
+/* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
+    TILES
+* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * */
+.tiles {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 3rem;
+}
+
+[class*='row'] {
+    display: flex;
+    justify-content: center;
+}
+
+.tile {
+    width: 62px;
+    height: 62px;
+    border: 1px solid var(--grey);
+    padding: 1px;
+    font-size: 32px;
+    margin: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.active {
+    border: 2px solid black;
+    padding: 0;
+}
+
+.color-absent {
+    background-color: var(--grey);
+    border: 2px solid var(--grey);
+    color: var(--text-present);
+}
+
+.color-present {
+    background-color: var(--gold);
+    border: 2px solid var(--gold);
+    color: var(--text-present);
+}
+
+.color-correct {
+    background-color: var(--green);
+    border: 2px solid var(--green);
+    color: var(--text-present);
+}
+
+/* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
+    KEYS
+* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * */
+.key {
+    height: 58px;
+    min-width: 43px;
+    background-color: var(--light-grey);
+    border-radius: 4px;
+    font-size: 20px;
+    margin: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.enter {
+    font-size: 12px;
+    padding: 0 4px;
+}
+
+.key:hover {
+    cursor: pointer;
+    opacity: 0.85;
+}
+
+.key-absent {
+    background-color: var(--grey);
+    color: white;
+}
+
+.key-present {
+    background-color: var(--gold);
+    color: white;
+}
+
+.key-correct {
+    background-color: var(--green);
+    color: white;
+}
