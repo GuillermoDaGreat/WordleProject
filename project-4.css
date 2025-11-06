@@ -49,15 +49,15 @@ h1 {
 }
 
 /* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
-    TILES
-* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * */
+      TILES
+  * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * */
 .tiles {
     display: flex;
     flex-direction: column;
     margin-bottom: 3rem;
 }
 
-[class*='row'] {
+[id*='row'] {
     display: flex;
     justify-content: center;
 }
@@ -98,8 +98,8 @@ h1 {
 }
 
 /* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
-    KEYS
-* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * */
+      KEYS
+  * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * */
 .key {
     height: 58px;
     min-width: 43px;
@@ -135,4 +135,28 @@ h1 {
 .key-correct {
     background-color: var(--green);
     color: white;
+}
+
+/* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
+    NOTICE
+* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * */
+.notice {
+    opacity: 0;
+    transition: opacity 0.2s;
+    background-color: var(--dark-grey);
+    color: white;
+    padding: 1rem;
+    display: inline-block;
+    border-radius: 4px;
+    box-shadow: var(--light-grey) 2px 2px 3px;
+    min-width: 176px;
+    position: absolute;
+    top: 54px;
+    left: calc(50% - 105px);
+    z-index: 100;
+}
+
+.open {
+    opacity: 1;
+    pointer-events: all;
 }
